@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "excel-mcp": {
+      "command": "python",
+      "args": ["/Users/xuhongxin8477/code/excel-mcp/server.py"],
+      "env": {
+        "EXCEL_MCP_CONFIG": "/Users/xuhongxin8477/code/excel-mcp/config.json"
+      }
+    }
+  }
+}

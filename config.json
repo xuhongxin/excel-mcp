@@ -1,0 +1,24 @@
+{
+  "server": {
+    "name": "excel-mcp",
+    "version": "1.0.0",
+    "transport": "stdio"
+  },
+  "excel": {
+    "max_file_size": "100MB",
+    "supported_formats": [".xlsx", ".xls", ".csv"],
+    "backup_enabled": true,
+    "temp_dir": "./temp"
+  },
+  "security": {
+    "allowed_paths": ["./data", "~/Documents", "~/Desktop"],
+    "forbidden_extensions": [".exe", ".bat", ".cmd"],
+    "max_memory_usage": "512MB"
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "./logs/excel_mcp.log",
+    "max_size": "10MB",
+    "backup_count": 5
+  }
+}
